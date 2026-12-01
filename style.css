@@ -36,6 +36,11 @@ h2 {
     padding: 20px 30px;
     display: inline-block;
     border-radius: 10px;
+    max-width: 800px;
+}
+
+.recipe-lists {
+    text-align: left;
 }
 
 /* ====================All paragraphs==================== */
@@ -45,6 +50,7 @@ p {
     width: 600px;
     padding: 20px;
     border-radius: 5px;
+    margin: 20px auto;
 }
 /* ====================All paragraphs Links==================== */
 p a {
